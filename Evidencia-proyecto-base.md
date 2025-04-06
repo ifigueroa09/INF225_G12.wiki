@@ -1,4 +1,4 @@
-[alumno.html](uploads/23056469d35f20a99a8ee40593ba702b/alumno.html)
+uploads/23056469d35f20a99a8ee40593ba702b/alumno.html
 
 [styles.css](uploads/37ec32eca91416abf2a58616beb4030d/styles.css)
 
