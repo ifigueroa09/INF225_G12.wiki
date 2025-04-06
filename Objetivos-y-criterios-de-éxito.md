@@ -28,7 +28,6 @@ Criterios de éxito:
 
     -La tasa de errores en la carga de datos es mínima.
 5. Proveer herramientas para seguimiento de desempeño por parte de los docentes.
-
 Criterios de éxito:
 
     -Se generan reportes exportables (PDF o Excel).
