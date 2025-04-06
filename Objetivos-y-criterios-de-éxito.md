@@ -1,5 +1,6 @@
 1. Acceso segmentado y seguro por perfiles (docente, alumno, administrador).
-   Criterios de éxito:
+
+Criterios de éxito:
 
     - Cada perfil accede únicamente a sus funcionalidades (verificación mediante pruebas de control de acceso).
 
@@ -10,7 +11,8 @@
     - Se generan logs de sesión y actividad por usuario, almacenados con cifrado y accesibles para auditoría.
 
 2. Integración con APIs institucionales para gestión automatizada de usuarios.
-   Criterios de éxito:
+
+Criterios de éxito:
 
     - Se integran correctamente al menos 2 APIs internas:
 
