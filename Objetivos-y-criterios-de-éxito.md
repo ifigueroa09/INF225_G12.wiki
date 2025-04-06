@@ -1,25 +1,21 @@
-1. Acceso segmentado y seguro por perfiles (docente, alumno, administrador).
-
+1. Garantizar acceso seguro a la plataforma.
 Criterios de éxito:
-
-    - Cada perfil accede únicamente a sus funcionalidades (verificación mediante pruebas de control de acceso).
-
-    - Implementación de autenticación segura.
-
-    - Se registra correctamente el colegio y grado al que pertenece cada alumno y el colegio/asignatura de cada docente.
-
-    - Se generan logs de sesión y actividad por usuario, almacenados con cifrado y accesibles para auditoría.
-
-2. Integración con APIs institucionales para gestión automatizada de usuarios.
-
+    -No se detectan accesos indebidos entre perfiles.
+    -Se implementa autenticación segura con tokens.
+2. Permitir acceso segmentado según perfil (docente, alumno, admin).
 Criterios de éxito:
-
-    - Se integran correctamente al menos 2 APIs internas:
-
-         - API de funcionarios (autenticación y datos docentes).
-
-         - API de estudiantes (colegio, grado, estado académico).
-
-    - El 100% de los ensayos aplicados se vinculan a estudiantes y docentes sin intervención manual.
-
-    - La tasa de errores en la carga de datos externa es menor al 2%.
+    -Cada usuario accede solo a las funciones permitidas según su rol.
+    -Al menos el 95% de los usuarios accede correctamente a su entorno asignado.
+3. Permitir acceso desde distintos dispositivos.
+Criterios de éxito:
+    -Se realizan pruebas en al menos 5 dispositivos distintos.
+    -Al menos el 90% de los estudiantes puede rendir un ensayo sin problemas técnicos.
+4. Automatizar la carga y actualización de datos de estudiantes y docentes.
+Criterios de éxito:
+    -Se integran 2 APIs internas (funcionarios y estudiantes).
+    -El 100% de los ensayos aplicados se vinculan a estudiantes y docentes sin intervención manual.
+    -La tasa de errores en la carga de datos es mínima.
+5. Proveer herramientas para seguimiento de desempeño por parte de los docentes.
+Criterios de éxito:
+    -Se generan reportes exportables (PDF o Excel).
+    -El 100% de los docentes puede visualizar resultados por alumno y curso.
