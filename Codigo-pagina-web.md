@@ -1,3 +1,0 @@
----
-title: Evidencia proyecto base
----
