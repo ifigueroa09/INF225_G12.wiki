@@ -1,1 +1,1 @@
-![modelo_de_dominio.drawio](uploads/41847279787c440806fe5fd2b85c0982/modelo_de_dominio.drawio)
+![modelo_de_dominio_2.svg](uploads/adc07f499367f7dc256e4f5fcd3eb3a5/modelo_de_dominio_2.svg)
