@@ -33,3 +33,7 @@ Criterios de éxito:
     -Se generan reportes exportables (PDF o Excel).
 
     -El 100% de los docentes puede visualizar resultados por alumno y curso.
+6. Generar una pagina web interactiva y accesible que permita a los estudiantes prepararse para la PAES.
+Criterios de éxito:
+    -La plataforma da acceso a ensayos, preguntas tipo PAES.
+    -La página debe ser fácil de usar e intuitiva, adaptándose a distintos dispositivos
