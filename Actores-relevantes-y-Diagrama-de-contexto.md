@@ -1,1 +1,1 @@
-![diagram.drawio.svg](uploads/dae7eda555e52c25e28f775539a5cba2/diagram.drawio.svg)
+![Diagrama_sin_título.drawio.svg](uploads/55158cbe6f690a5c9906e12aa2749542/Diagrama_sin_título.drawio.svg)
