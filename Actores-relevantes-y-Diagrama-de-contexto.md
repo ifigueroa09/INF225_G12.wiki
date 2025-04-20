@@ -1,1 +1,1 @@
-![Diagrama_Actores.drawio](uploads/52bdf2a8b0e3e13f8cecb1ed275e9b30/Diagrama_Actores.drawio)
+![Diagrama_Actores.svg](uploads/1ba9dc45fdebc72bb7711ec44db90193/Diagrama_Actores.svg)
