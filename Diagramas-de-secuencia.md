@@ -4,4 +4,4 @@ A continuación se presentan los diagramas de secuencia para cada historia de us
 
 - **[HU2: [Acceso del alumno y Rendición ensayo PAES]](HU2: [Acceso del alumno y Rendición ensayo PAES])**
 
-- **[HU3: Visualizar análisis de resultados por alumno](HU3: [Visualizar análisis de resultados por alumno])**
+- **[HU3: Visualizar análisis de resultados por alumno](HU3: Visualizar análisis de resultados por alumno)**
