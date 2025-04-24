@@ -1,2 +1,1 @@
-
-![diagramadesecuencia11.drawio](uploads/f50de604860cc285b237be9bb4365912/diagramadesecuencia11.drawio.png)
+![diagramadesecuencia1.1.drawio](uploads/28c91b54581a288058cf96456e53db04/diagramadesecuencia1.1.drawio.png)
