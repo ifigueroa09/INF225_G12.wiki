@@ -1,4 +1,5 @@
 ---
 title: HU2 Rendición ensayo PAES
 ---
-![diagramadesecuencia22.drawio](uploads/14fcfddd96675dfec27a8e3f60a29f45/diagramadesecuencia22.drawio.png)
+
+![drawio](uploads/d8ed61f1229808c774391e8882a2b9f3/drawio.png)
