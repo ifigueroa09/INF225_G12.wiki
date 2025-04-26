@@ -1,3 +1,4 @@
-[paes-pag.zip](uploads/9181d0d5c116ea7c8ea9e623768103ca/paes-pag.zip)
-El proyecto se tuvo que subir como un archivo .zip por motivos de la cantidad de elementos que forman el proyecto igualmente existe el readme dentro de este archivo .zip para guiarse en el código
+El proyecto se tuvo que subir como un archivo .zip por motivos de la cantidad de elementos que forman el proyecto igualmente existe el readme dentro de este archivo .zip para guiarse en el código.
+
+[paes-pag.zip](uploads/381377ef979353efeb93cdb2777aed3c/paes-pag.zip)
 
