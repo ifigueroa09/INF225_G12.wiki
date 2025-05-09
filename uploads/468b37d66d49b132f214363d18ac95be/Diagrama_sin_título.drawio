@@ -1,0 +1,122 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36" version="27.0.2">
+  <diagram name="Page-1" id="2YBvvXClWsGukQMizWep">
+    <mxGraphModel dx="491" dy="311" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-34" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="60" y="20" width="520" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-4" value="Docente" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="40" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-6" value="Interfaz" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="240" y="40" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-7" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="UrtX9Bc2tdMMcobaiXZk-6">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="280" y="280" as="sourcePoint" />
+            <mxPoint x="280" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-8" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="280" as="sourcePoint" />
+            <mxPoint x="120" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-9" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="115" y="100" width="10" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-10" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="275" y="100" width="10" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-11" value="" style="endArrow=classic;html=1;rounded=0;exitX=1.233;exitY=0.129;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.1;entryY=0.118;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="UrtX9Bc2tdMMcobaiXZk-9" target="UrtX9Bc2tdMMcobaiXZk-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="170" as="sourcePoint" />
+            <mxPoint x="270" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-12" value="Accede a la sección&lt;div&gt;banco de preguntas&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="150" y="90" width="90" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-14" value="Servicios Backend" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="40" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-15" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="UrtX9Bc2tdMMcobaiXZk-16" target="UrtX9Bc2tdMMcobaiXZk-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="280" as="sourcePoint" />
+            <mxPoint x="460" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-17" value="" style="endArrow=none;dashed=1;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="UrtX9Bc2tdMMcobaiXZk-16">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="280" as="sourcePoint" />
+            <mxPoint x="440" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-16" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="435" y="100" width="10" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-18" value="" style="endArrow=classic;html=1;rounded=0;exitX=1.167;exitY=0.114;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.1;entryY=0.118;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="286.6700000000001" y="112.38" as="sourcePoint" />
+            <mxPoint x="436" y="113.05999999999995" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-19" value="Consulta Información&amp;nbsp;&lt;div&gt;del Banco de Preguntas&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="305" y="87" width="110" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-20" value="" style="endArrow=classic;html=1;rounded=0;entryX=1.033;entryY=0.361;entryDx=0;entryDy=0;entryPerimeter=0;exitX=-0.367;exitY=0.361;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="UrtX9Bc2tdMMcobaiXZk-16" target="UrtX9Bc2tdMMcobaiXZk-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="420" y="170" as="sourcePoint" />
+            <mxPoint x="460" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-21" value="Entrega la&amp;nbsp;&lt;div&gt;información Solicitada&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=9;" vertex="1" parent="1">
+          <mxGeometry x="308" y="130" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-24" value="" style="endArrow=classic;html=1;rounded=0;entryX=1.167;entryY=0.549;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="UrtX9Bc2tdMMcobaiXZk-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="274" y="193" as="sourcePoint" />
+            <mxPoint x="130" y="192" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-25" value="Muestra la sección del&lt;div&gt;Banco de preguntas&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="141" y="159" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-27" value="" style="endArrow=classic;html=1;rounded=0;exitX=1.033;exitY=0.902;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.3;entryY=0.898;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="UrtX9Bc2tdMMcobaiXZk-9" target="UrtX9Bc2tdMMcobaiXZk-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="410" y="170" as="sourcePoint" />
+            <mxPoint x="460" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-28" value="Agrega una&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Pregunta al&amp;nbsp;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Banco de Preguntas&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="135" y="219" width="130" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-29" value="" style="endArrow=classic;html=1;rounded=0;exitX=1.033;exitY=0.612;exitDx=0;exitDy=0;exitPerimeter=0;entryX=-0.1;entryY=0.616;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="285.3299999999999" y="238.03999999999996" as="sourcePoint" />
+            <mxPoint x="434" y="238.72000000000003" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-30" value="Envía la información&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;actualizada&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;&amp;nbsp;al servicio Backend&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=8;" vertex="1" parent="1">
+          <mxGeometry x="289" y="210" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-32" value="" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1.128;entryY=0.647;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="UrtX9Bc2tdMMcobaiXZk-16">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="445" y="184.57" as="sourcePoint" />
+            <mxPoint x="490" y="250" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="490" y="185" />
+              <mxPoint x="490" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UrtX9Bc2tdMMcobaiXZk-33" value="El Backend guarda los cambios&lt;div&gt;hechos al banco de preguntas&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=7;" vertex="1" parent="1">
+          <mxGeometry x="450" y="159" width="120" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
