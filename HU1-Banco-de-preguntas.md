@@ -1,4 +1,5 @@
 ---
 title: HU1 Banco de preguntas
 ---
-![Diagrama_sin_título.drawio](uploads/468b37d66d49b132f214363d18ac95be/Diagrama_sin_título.drawio)
+
+![Diagrama_sin_título.svg](uploads/6a2742c35ffb09a198e110f38418c61b/Diagrama_sin_título.svg)
