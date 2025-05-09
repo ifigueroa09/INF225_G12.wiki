@@ -1,5 +1,4 @@
 ---
 title: HU2 Rendición ensayo PAES
 ---
-
-![drawio](uploads/d8ed61f1229808c774391e8882a2b9f3/drawio.png)
+![HU2.svg](uploads/44be52c7812d8a84d1f777a12da25148/HU2.svg)
