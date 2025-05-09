@@ -1,5 +1,4 @@
 ---
 title: HU1 Banco de preguntas
 ---
-
-![diagramaDeSecuencia](uploads/a40625617093d88525c74d76a62339d9/diagramaDeSecuencia.png)
+![Diagrama_sin_título.drawio](uploads/468b37d66d49b132f214363d18ac95be/Diagrama_sin_título.drawio)
