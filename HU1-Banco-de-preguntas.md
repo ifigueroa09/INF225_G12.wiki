@@ -3,4 +3,5 @@ title: HU1 Banco de preguntas
 ---
 
 
-![HU1.svg](uploads/6e25c057d0f2c33c749a0ba5513a233f/HU1.svg)
+
+![hu4.png.svg](uploads/cba108d326c85357c32b373027c0c241/hu4.png.svg)
