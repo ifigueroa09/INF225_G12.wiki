@@ -8,7 +8,7 @@ El cliente ha entregado la estructura de las siguientes APIs para su revisión:
 - `api_docentes`
 - `api_directivos`
 
-Estas APIs han sido entregadas únicamente para su análisis documental; no se cuenta con acciso a estas para realizar pruebas. Por lo tanto, se consideran como componentes externos tipo "caja negra", es decir, se asume que entregan los datos definidos en su documentación y responden correctamente según los endpoints especificados.
+Estas APIs han sido entregadas únicamente para su análisis documental; no se cuenta con acceso a estas para realizar pruebas. Por lo tanto, se consideran como componentes externos tipo "caja negra", es decir, se asume que entregan los datos definidos en su documentación y responden correctamente según los endpoints especificados.
 
 ---
 
