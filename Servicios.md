@@ -6,8 +6,10 @@ En el desarrollo del prototipo de la plataforma de ensayos PAES, se contempla la
 
 Las APIs servirán para:
 
-- Obtener el listado de ensayos disponibles por asignatura.
-- Acceder a preguntas y respuestas de cada ensayo.
-- Enviar respuestas del usuario y recibir una retroalimentación automática.
-- Consultar el historial de puntajes del usuario.
+- Conseguir el listado de colegios que pertenecen a la empresa del cliente.
+- Conseguir el listado de profesores pertenecientes a los colegios asociados al cliente.
+- Conseguir el listado de cursos pertenecientes a los colegios.
+- Conseguir el listado de alumnos perteneciente a los cursos.
+- Conseguir un listado con los directivos de los colegios.
+
 
