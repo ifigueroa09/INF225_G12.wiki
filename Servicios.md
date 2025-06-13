@@ -22,7 +22,7 @@ A continuación, se describe cómo se planea utilizar cada API dentro del sistem
 
 ### `api_cursos`
 - **Uso previsto**: Listado de cursos por colegio, niveles y años, además entrega información de los profesores jefes de cada curso.
-- **Momento de uso**: Al crear un nuevo ensayo o asignar un ensayo a un curso. También debería ser capaz de que al momento de analizar las estadísticas de los alumnos, detallar el rendimiento del este.
+- **Momento de uso**: Al crear un nuevo ensayo o asignar un ensayo a un curso. También debería ser capaz de permitir visualizar el rendimiento de este.
 
 ### `api_alumnos`
 - **Uso previsto**: Información de estudiantes (nombre, RUT, curso asociado, etc.).
@@ -30,7 +30,7 @@ A continuación, se describe cómo se planea utilizar cada API dentro del sistem
 
 ### `api_docentes`
 - **Uso previsto**: Datos de docentes asociados a los colegios.
-- **Momento de uso**: Al generar reportes de desempeño por docente o al notificar evaluaciones.
+- **Momento de uso**: Al generar reportes de desempeño por docente, notificar evaluaciones y también el generar las preguntas al banco de preguntas, para la creación de los ensayos PAES.
 
 ### `api_directivos`
 - **Uso previsto**: Datos de los usuarios con rol de gestión institucional.
