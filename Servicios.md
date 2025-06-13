@@ -8,11 +8,11 @@ El cliente ha entregado la estructura de las siguientes APIs para su revisión:
 - `api_docentes`
 - `api_directivos`
 
-Estas APIs han sido entregadas **únicamente para su análisis documental**; no se cuenta con acceso activo para realizar pruebas. Por lo tanto, se consideran como **componentes externos tipo "caja negra"**, es decir, se asume que entregan los datos definidos en su documentación y responden correctamente según los endpoints especificados.
+Estas APIs han sido entregadas únicamente para su análisis documental; no se cuenta con acceso activo para realizar pruebas. Por lo tanto, se consideran como componentes externos tipo "caja negra", es decir, se asume que entregan los datos definidos en su documentación y responden correctamente según los endpoints especificados.
 
 ---
 
-## 🔁 Integración en el flujo del sistema
+## Integración en el flujo del sistema
 
 A continuación, se describe cómo se planea utilizar cada API dentro del sistema:
 
@@ -38,6 +38,6 @@ A continuación, se describe cómo se planea utilizar cada API dentro del sistem
 
 ---
 
-## 🧪 Estrategia de prueba
+## Estrategia de prueba
 
-Debido a la falta de acceso operativo, **se utilizan datos simulados (mock)** en el prototipo, los cuales replican la estructura esperada según la documentación revisada de cada API. Esto permite mantener la lógica del sistema y facilitar una futura integración cuando se otorgue el acceso real.
+Debido a la falta de acceso operativo, se utilizan datos simulados (mock) en el prototipo, los cuales replican la estructura esperada según la documentación revisada de cada API. Esto permite mantener la lógica del sistema y facilitar una futura integración cuando se otorgue el acceso real.
