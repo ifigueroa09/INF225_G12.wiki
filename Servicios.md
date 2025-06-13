@@ -8,7 +8,7 @@ El cliente ha entregado la estructura de las siguientes APIs para su revisión:
 - `api_docentes`
 - `api_directivos`
 
-Estas APIs han sido entregadas únicamente para su análisis documental; no se cuenta con acceso activo para realizar pruebas. Por lo tanto, se consideran como componentes externos tipo "caja negra", es decir, se asume que entregan los datos definidos en su documentación y responden correctamente según los endpoints especificados.
+Estas APIs han sido entregadas únicamente para su análisis documental; no se cuenta con acciso a estas para realizar pruebas. Por lo tanto, se consideran como componentes externos tipo "caja negra", es decir, se asume que entregan los datos definidos en su documentación y responden correctamente según los endpoints especificados.
 
 ---
 
@@ -21,15 +21,15 @@ A continuación, se describe cómo se planea utilizar cada API dentro del sistem
 - **Momento de uso**: Al momento de registrar o consultar datos de estudiantes o docentes.
 
 ### `api_cursos`
-- **Uso previsto**: Listado de cursos por colegio, niveles y años.
+- **Uso previsto**: Listado de cursos por colegio, niveles y años, además entrega información de los profesores jefes de cada curso.
 - **Momento de uso**: Al crear un nuevo ensayo o asignar un ensayo a un curso.
 
 ### `api_alumnos`
-- **Uso previsto**: Información de estudiantes (nombre, RUT, curso asociado).
+- **Uso previsto**: Información de estudiantes (nombre, RUT, curso asociado, etc.).
 - **Momento de uso**: Al asignar ensayos a alumnos y al consultar resultados individuales.
 
 ### `api_docentes`
-- **Uso previsto**: Datos de docentes responsables de los cursos.
+- **Uso previsto**: Datos de docentes asociados a los colegios.
 - **Momento de uso**: Al generar reportes de desempeño por docente o al notificar evaluaciones.
 
 ### `api_directivos`
@@ -40,4 +40,4 @@ A continuación, se describe cómo se planea utilizar cada API dentro del sistem
 
 ## Estrategia de prueba
 
-Debido a la falta de acceso operativo, se utilizan datos simulados (mock) en el prototipo, los cuales replican la estructura esperada según la documentación revisada de cada API. Esto permite mantener la lógica del sistema y facilitar una futura integración cuando se otorgue el acceso real.
+Debido a la falta de acceso operativo, se utilizan datos simulados en el prototipo, los cuales replican la estructura esperada según la documentación revisada de cada API. Esto permite mantener la lógica del sistema y facilitar una futura integración cuando se otorgue el acceso real.
