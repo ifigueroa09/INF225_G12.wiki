@@ -22,7 +22,7 @@ A continuación, se describe cómo se planea utilizar cada API dentro del sistem
 
 ### `api_cursos`
 - **Uso previsto**: Listado de cursos por colegio, niveles y años, además entrega información de los profesores jefes de cada curso.
-- **Momento de uso**: Al crear un nuevo ensayo o asignar un ensayo a un curso.
+- **Momento de uso**: Al crear un nuevo ensayo o asignar un ensayo a un curso. También debería ser capaz de que al momento de analizar las estadísticas de los alumnos, detallar el rendimiento del este.
 
 ### `api_alumnos`
 - **Uso previsto**: Información de estudiantes (nombre, RUT, curso asociado, etc.).
