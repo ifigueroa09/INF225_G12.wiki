@@ -1,15 +1,43 @@
-# Servicios: Uso de la API en el prototipo de la página de Ensayos PAES
+# Servicios: Uso planificado de las APIs entregadas por el cliente
 
-En el desarrollo del prototipo de la plataforma de ensayos PAES, se contempla la integración con una o más APIs que permitirán acceder y mostrar datos clave relacionados con los ensayos rendidos, preguntas, puntajes y retroalimentación. Aunque actualmente no se cuenta con acceso operativo a estas APIs (por estar en desarrollo o depender de fuentes externas), se ha planificado su utilización del siguiente modo:
+El cliente ha entregado la estructura de las siguientes APIs para su revisión:
 
-## 1. Objetivo del uso de APIs
+- `api_colegios`
+- `api_cursos`
+- `api_alumnos`
+- `api_docentes`
+- `api_directivos`
 
-Las APIs servirán para:
+Estas APIs han sido entregadas **únicamente para su análisis documental**; no se cuenta con acceso activo para realizar pruebas. Por lo tanto, se consideran como **componentes externos tipo "caja negra"**, es decir, se asume que entregan los datos definidos en su documentación y responden correctamente según los endpoints especificados.
 
-- Conseguir el listado de colegios que pertenecen a la empresa del cliente.
-- Conseguir el listado de profesores pertenecientes a los colegios asociados al cliente.
-- Conseguir el listado de cursos pertenecientes a los colegios.
-- Conseguir el listado de alumnos perteneciente a los cursos.
-- Conseguir un listado con los directivos de los colegios.
+---
 
+## 🔁 Integración en el flujo del sistema
 
+A continuación, se describe cómo se planea utilizar cada API dentro del sistema:
+
+### `api_colegios`
+- **Uso previsto**: Obtener información institucional básica de cada establecimiento (nombre, dirección, tipo de colegio, etc.).
+- **Momento de uso**: Al momento de registrar o consultar datos de estudiantes o docentes.
+
+### `api_cursos`
+- **Uso previsto**: Listado de cursos por colegio, niveles y años.
+- **Momento de uso**: Al crear un nuevo ensayo o asignar un ensayo a un curso.
+
+### `api_alumnos`
+- **Uso previsto**: Información de estudiantes (nombre, RUT, curso asociado).
+- **Momento de uso**: Al asignar ensayos a alumnos y al consultar resultados individuales.
+
+### `api_docentes`
+- **Uso previsto**: Datos de docentes responsables de los cursos.
+- **Momento de uso**: Al generar reportes de desempeño por docente o al notificar evaluaciones.
+
+### `api_directivos`
+- **Uso previsto**: Datos de los usuarios con rol de gestión institucional.
+- **Momento de uso**: Al emitir reportes globales de desempeño o administrar la vista general del colegio.
+
+---
+
+## 🧪 Estrategia de prueba
+
+Debido a la falta de acceso operativo, **se utilizan datos simulados (mock)** en el prototipo, los cuales replican la estructura esperada según la documentación revisada de cada API. Esto permite mantener la lógica del sistema y facilitar una futura integración cuando se otorgue el acceso real.
