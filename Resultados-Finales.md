@@ -19,6 +19,16 @@ Durante el desarrollo del proyecto, logramos implementar y finalizar exitosament
 **Historial de ensayos rendidos**: En proceso de implementación. Permitirá a los estudiantes revisar su historial completo de ensayos rendidos con sus respectivos resultados, para que puedan ver su progreso a lo largo del tiempo.
 -> Asociado a HU6.
 
+## Matriz de trazabilidad##
+
+| Historia de Usuario | Funcionalidad desarrollada                             | Estado      |
+|---------------------|--------------------------------------------------------|-------------|
+| HU1: Banco de preguntas | Sistema para almacenar y categorizar preguntas      | ✅ Finalizado |
+| HU2: Rendición ensayo PAES | Interfaz y lógica para rendir ensayos en línea   | ✅ Finalizado |
+| HU3: Análisis por alumno | Panel con gráficos y estadísticas individuales     | ✅ Finalizado |
+| HU4: Armar ensayos PAES | Herramienta para crear ensayos                     | ✅ Finalizado |
+| HU5: Corrección y feedback | Corrección automática con retroalimentación    | ✅ Finalizado |
+| HU6: Historial de ensayos | Registro consultable de ensayos rendidos         | 🚧 En desarrollo |
 
 
 
