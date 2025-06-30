@@ -23,11 +23,11 @@ Durante el desarrollo del proyecto, logramos implementar y finalizar exitosament
 
 | Historia de Usuario | Funcionalidad desarrollada                             | Estado      |
 |---------------------|--------------------------------------------------------|-------------|
-| HU1: Banco de preguntas | Sistema para almacenar y categorizar preguntas      | ✅ Finalizado |
+| HU1: Banco de preguntas | Sistema para almacenar, categorizar preguntas y crear preguntas      | ✅ Finalizado |
 | HU2: Rendición ensayo PAES | Interfaz y lógica para rendir ensayos en línea   | ✅ Finalizado |
-| HU3: Análisis por alumno | Panel con gráficos y estadísticas individuales     | ✅ Finalizado |
+| HU3: Análisis por alumno | Panel con estadísticas individuales de los resultados de los alumnos  | ✅ Finalizado |
 | HU4: Armar ensayos PAES | Herramienta para crear ensayos                     | ✅ Finalizado |
-| HU5: Corrección y feedback | Corrección automática con retroalimentación    | ✅ Finalizado |
+| HU5: Corrección y feedback | Corrección automática con retroalimentación por alternativa    | ✅ Finalizado |
 | HU6: Historial de ensayos | Registro consultable de ensayos rendidos         | 🚧 En desarrollo |
 
 
