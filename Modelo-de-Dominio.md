@@ -1,0 +1,1 @@
+![modelo_de_dominio_2](uploads/a914bcdc9d069cbe19e50b7a739de1e2/modelo_de_dominio_2.png)

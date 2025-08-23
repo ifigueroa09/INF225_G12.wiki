@@ -1,0 +1,1 @@
+![Diagrama_Actores.svg](uploads/1ba9dc45fdebc72bb7711ec44db90193/Diagrama_Actores.svg)

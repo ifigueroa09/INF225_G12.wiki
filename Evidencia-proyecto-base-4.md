@@ -1,0 +1,2 @@
+Aquí estaría la evidencia de nuestro estado actual de nuestra pagina, con la nueva funcionalidad de que ahora los estudiantes pueden guardar mas de un ensayo, además de que pueden revisar pregunta a pregunta los ensayos con comentarios de retroalimentación explicando porque una respuesta es la correcta.
+[inf236g14.zip](uploads/9714742a1b47cb0a9f34043ff1b9b862/inf236g14.zip)
