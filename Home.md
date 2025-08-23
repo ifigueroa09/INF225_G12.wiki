@@ -5,6 +5,7 @@
 
 ###  Planificación y Objetivos
 * [Objetivos y Criterios de éxito](Objetivos-y-criterios-de-éxito)
+* [SEMAT - Estado del proyecto](SEMAT)
 
 ### Análisis y Diseño
 * [Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
