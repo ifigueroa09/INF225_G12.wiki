@@ -1,1 +1,0 @@
-Aquí esta la actualización de código, ahora funcionan las dos vistas de alumno y profesor[Pagina_Ensayo_Paes.zip](uploads/62d2974bbbecdefcc7aace1d8e736664/Pagina_Ensayo_Paes.zip)
