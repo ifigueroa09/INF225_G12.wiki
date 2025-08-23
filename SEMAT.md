@@ -43,7 +43,9 @@ Retroalimentar en cierre de cada sesión de trabajo: identificar qué funcionó 
 Asignación explícita de roles de equipo: un miembro como coordinador, otro como representante del cliente y el resto como desarrolladores.
 
 3.Requisitos
+
 Estado actual: Acotados
+
 Estado siguiente: Coherentes
 
 Actualmente están acotados pero aún no se han validado del todo con los usuarios ni se ha asegurado que sean coherentes y completos. Si no se avanza en este Alpha, existe riesgo de construir una solución que no responda realmente a las necesidades del colegio o de los estudiantes.
