@@ -1,1 +1,1 @@
-![modelo_de_dominio_2](uploads/a914bcdc9d069cbe19e50b7a739de1e2/modelo_de_dominio_2.png)
+![Modelo de Dominio](<img width="791" height="621" alt="UML" src="https://github.com/user-attachments/assets/59acae1a-8de0-4b3a-a70a-2247c49618ac" />)
