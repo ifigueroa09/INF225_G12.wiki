@@ -20,3 +20,6 @@ El siguiente proceso describe cómo los diferentes actores interactúan con la p
    - Supervisa la seguridad y funcionamiento general de la plataforma.
 
 Este proceso refleja la visión de nuestro cliente: entregar a los estudiantes retroalimentación inmediata, a los docentes herramientas de análisis y a los analistas información consolidada para la gestión institucional.
+
+A continuación se presenta una imagen ilustrativa del proceso descrito:
+<img width="941" height="708" alt="image" src="https://github.com/user-attachments/assets/965b635f-dbab-4e51-926d-5c67dadaa4d4" />
