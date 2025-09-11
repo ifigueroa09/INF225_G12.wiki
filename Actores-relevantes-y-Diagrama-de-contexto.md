@@ -1,3 +1,5 @@
+## Actores relevantes
+
 Los siguientes actores interactúan con la plataforma de ensayos PAES:  
 
 - **Estudiante**  
@@ -21,5 +23,9 @@ Los siguientes actores interactúan con la plataforma de ensayos PAES:
   * Utiliza los resultados consolidados para orientar estrategias institucionales.  
   * Evalúa indicadores de éxito y calidad de la enseñanza.  
 
+---
 
-![Diagrama_Actores.svg](uploads/1ba9dc45fdebc72bb7711ec44db90193/Diagrama_Actores.svg)
+## Diagrama de contexto
+
+<img width="751" height="426" alt="diagramaDeContexto" src="https://github.com/user-attachments/assets/62ea6c95-80cc-4ea7-818c-72546fd9ba21" />
+
