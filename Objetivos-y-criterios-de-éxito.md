@@ -1,36 +1,11 @@
-
 ## Objetivo General  
-Consolidar una plataforma digital segura, accesible e intuitiva que permita a los estudiantes prepararse para la **PAES**, ofreciendo retroalimentación clara, apoyo pedagógico a docentes y datos útiles para la gestión académica.  
+Consolidar una plataforma digital que permita a los estudiantes prepararse para la **PAES**, ofreciendo retroalimentación clara, apoyo pedagógico a docentes y datos útiles para la gestión académica.  
 
 ---
 
 ## Objetivos y Criterios de Éxito  
 
-### 1. Garantizar acceso seguro a la plataforma  
-- **Objetivo de negocio:** Generar confianza en el uso de la plataforma evitando accesos indebidos y protegiendo la información de los usuarios.  
-- **Criterios de éxito:**  
-  * No se detectan accesos indebidos entre perfiles.  
-  * Los usuarios acceden sin incidentes de seguridad durante el semestre académico.  
-
----
-
-### 2. Permitir acceso segmentado según perfil (docente, alumno, admin)  
-- **Objetivo de negocio:** Asegurar que cada usuario solo utilice las funciones que le corresponden, garantizando un uso ordenado del sistema.  
-- **Criterios de éxito:**  
-  * Cada usuario accede únicamente a las funcionalidades asociadas a su rol.  
-  * Al menos el **95% de los usuarios** accede correctamente a su entorno asignado.  
-
----
-
-### 3. Permitir acceso desde distintos dispositivos  
-- **Objetivo de negocio:** Ampliar la cobertura de uso para que los estudiantes puedan rendir ensayos en cualquier dispositivo disponible.  
-- **Criterios de éxito:**  
-  * Se realizan pruebas en al menos **3 dispositivos distintos** (PC, tablet, celular).  
-  * Al menos el **90% de los estudiantes** logra rendir un ensayo sin problemas técnicos.  
-
----
-
-### 4. Automatizar la carga y actualización de datos de estudiantes y docentes  
+### 1. Automatizar la carga y actualización de datos de estudiantes y docentes  
 - **Objetivo de negocio:** Reducir la carga administrativa y los errores humanos en la gestión de datos.  
 - **Criterios de éxito:**  
   * El **100% de los ensayos** aplicados se vinculan automáticamente a estudiantes y docentes.  
@@ -38,7 +13,15 @@ Consolidar una plataforma digital segura, accesible e intuitiva que permita a lo
 
 ---
 
-### 5. Proveer herramientas para seguimiento de desempeño por parte de los docentes  
+### 2. Permitir acceso segmentado según perfil (docente, alumno, administrador)  
+- **Objetivo de negocio:** Asegurar que cada usuario solo utilice las funciones que le corresponden, garantizando un uso ordenado del sistema.  
+- **Criterios de éxito:**  
+  * Cada usuario accede únicamente a las funcionalidades asociadas a su rol.  
+  * Al menos el **95% de los usuarios** accede correctamente a su entorno asignado.  
+
+---
+
+### 3. Proveer herramientas para el seguimiento del desempeño estudiantil  
 - **Objetivo de negocio:** Facilitar a los docentes el análisis del rendimiento de sus alumnos para orientar mejor su enseñanza.  
 - **Criterios de éxito:**  
   * El **100% de los docentes** accede a reportes por estudiante y curso.  
@@ -46,8 +29,28 @@ Consolidar una plataforma digital segura, accesible e intuitiva que permita a lo
 
 ---
 
-### 6. Generar una página web interactiva y accesible  
-- **Objetivo de negocio:** Brindar a los estudiantes un entorno intuitivo y motivador que incentive la práctica continua.  
+## Requisitos No Funcionales (Atributos de Calidad)  
+
+### 1. Seguridad  
+- **Descripción:** Control de acceso seguro, encriptación de datos y protección de la información sensible de los usuarios.  
 - **Criterios de éxito:**  
-  * La plataforma da acceso a ensayos y preguntas tipo PAES.  
-  * La página se adapta correctamente a distintos dispositivos.  
+  * No se detectan accesos indebidos entre perfiles.  
+  * Los usuarios acceden sin incidentes de seguridad durante el semestre académico.  
+
+---
+
+### 2. Responsividad  
+- **Descripción:** La plataforma debe adaptarse correctamente a distintos dispositivos (computador, tablet, celular).  
+- **Criterios de éxito:**  
+  * Se realizan pruebas en al menos **3 dispositivos distintos**.  
+  * Al menos el **90% de los estudiantes** logra rendir un ensayo sin problemas técnicos.  
+
+---
+
+### 3. Usabilidad  
+- **Descripción:** El entorno debe ser intuitivo, accesible y motivador, incentivando la práctica continua de los estudiantes.  
+- **Criterios de éxito:**  
+  * La interfaz es comprensible para usuarios de distintos niveles educativos.  
+  * Los estudiantes logran navegar y rendir ensayos sin requerir asistencia externa.  
+
+---
