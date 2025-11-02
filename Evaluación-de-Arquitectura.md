@@ -12,6 +12,15 @@ Se identifican los siguientes tres *concerns* principales:
 | **Seguridad y privacidad de los datos** | El sistema maneja información sensible (RUT, resultados, usuarios), por lo que debe evitar accesos no autorizados y proteger la base de datos. |
 | **Escalabilidad** | El sistema debe poder adaptarse a un número creciente de usuarios y colegios sin pérdida de rendimiento. |
 
+### Atributos de calidad asociados a la tabla superior
+
+| Concern | Atributos de calidad relacionados | Descripción |
+|----------|----------------------------------|--------------|
+| **Disponibilidad del sistema** | Disponibilidad, confiabilidad | El sistema debe estar accesible durante toda la jornada de ensayos sin interrupciones. |
+| **Seguridad y privacidad de los datos** | Seguridad, confidencialidad, integridad | Los datos personales y resultados deben protegerse contra accesos no autorizados. |
+| **Escalabilidad** | Escalabilidad, rendimiento, mantenibilidad | La arquitectura modular debe soportar el aumento de usuarios y colegios sin degradar el rendimiento. |
+
+
 ---
 
 ## 2. Impacto de los concerns en decisiones de arquitectura
