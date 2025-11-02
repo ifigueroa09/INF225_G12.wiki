@@ -28,6 +28,6 @@
 * [Proceso](Proceso-descrito-por-el-cliente)
 
 ### Evaluación de Arquitectura
-* [C1](C1)
+* [Concern 1: Integración con Google Classroom](Concern-1-Integración-con-Google-Classroom)
 * [C2](C2)
 * [C3](C3)
