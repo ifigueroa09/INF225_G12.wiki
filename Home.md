@@ -29,5 +29,5 @@
 
 ### Evaluación de Arquitectura
 * [Concern 1: Integración con Google Classroom](Concern-1-Integración-con-Google-Classroom)
-* [C2](C2)
+* [Concern 2: Rendimiento en creación/rendición de ensayos y envío de resultados](Rendimiento-en-creación/rendición-de-ensayos-y-envío-de-resultados)
 * [C3](C3)
