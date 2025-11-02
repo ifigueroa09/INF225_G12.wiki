@@ -26,3 +26,5 @@
 
 ### Proceso descrito por el cliente
 * [Proceso](Proceso-descrito-por-el-cliente)
+
+### Evaluación de Arquitectura
