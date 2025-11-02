@@ -104,3 +104,22 @@ python -m unittest discover -s tests -v
 
 <img width="1131" height="271" alt="image" src="https://github.com/user-attachments/assets/efae0620-0e86-425a-88a0-994d71e2b5e8" />
 
+---
+
+## Clases de equivalencia y valores frontera
+
+- **POST /api/ensayos**
+  - **CE válida** → profesor + datos correctos → **200 OK**  
+    **Cuerpo esperado:** `{"ensayo_id": <int>}`  
+  - **CE inválida** → alumno (sin permisos) → **403 Forbidden**
+
+- **POST /api/resultados**
+  - **CE válida** → campos completos → **200 OK**  
+    **Cuerpo esperado:** `ok`
+  - **Frontera** → campos `null` o faltantes → **500 Internal Server Error** *(comportamiento actual de la API; ideal: **400 Bad Request**)*
+
+---
+
+**Ubicación del código:** `/tests/`  
+**Evidencia:** `tests/resultados_pruebas.png`
+
