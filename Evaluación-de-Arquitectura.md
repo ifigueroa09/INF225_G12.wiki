@@ -1,5 +1,3 @@
-# Evaluación de Arquitectura
-
 El objetivo de esta sección es evaluar la arquitectura general de la solución desarrollada hasta el momento, considerando los *concerns* más relevantes del cliente, su impacto en los atributos de calidad y las decisiones de arquitectura que guían el diseño de la plataforma PAES.
 
 ---
