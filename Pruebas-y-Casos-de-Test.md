@@ -99,3 +99,8 @@ Además, se indicará la ubicación del código de pruebas (carpeta /tests/) y l
 ```bash
 pip install -r requirements.txt
 python -m unittest discover -s tests -v
+```
+
+
+<img width="1131" height="271" alt="image" src="https://github.com/user-attachments/assets/efae0620-0e86-425a-88a0-994d71e2b5e8" />
+
