@@ -1,5 +1,5 @@
 1. **Interoperabilidad + Seguridad + Modificabilidad**
--En el ambiente de producción, cuando un docente se le otorga permisos y este selecciona un curso en Google Classroom. entonces la    plataforma debe importar y mostrar la lista de alumnos; importación ≤ 5 s ; Manejo de errores de OAuth y rate limits; trazabilidad de sincronizaciones.
+  - En el ambiente de producción, cuando un docente se le otorga permisos y este selecciona un curso en Google Classroom. entonces la    plataforma debe importar y mostrar la lista de alumnos; importación ≤ 5 s ; Manejo de errores de OAuth y rate limits; trazabilidad de sincronizaciones.
 
 2. **Impacto en la arquitectura**: 
   - Servicio de Integración: evitar acoplar UI/backend a API de google; facilita pruebas y cambios en OAuth
