@@ -29,3 +29,6 @@
 
 ### Evaluación de Arquitectura
 * [Evaluación de Arquitectura e Iteracion de HU´s](Evaluación-de-Arquitectura-e-Iteracion-de-HU´s)
+* [Concern 1: Disponibilidad](Concern-1-Disponibilidad)
+* [Concern 2: Seguridad y privacidad](Concern-2-Seguridad-y-privacidad)
+* [Concern 3: Escalabilidad y Rendimiento](Concern-3-Escabilidad-y-Rendimiento)
