@@ -32,3 +32,6 @@
 * [Concern 1: Disponibilidad](Concern-1-Disponibilidad)
 * [Concern 2: Seguridad y privacidad](Concern-2-Seguridad-y-privacidad)
 * [Concern 3: Escalabilidad y Rendimiento](Concern-3-Escabilidad-y-Rendimiento)
+### Inspección de Código (SonarCloud)
+* [Issues 1](Issues_uno)
+* [Issues 2](Issues_dos)
