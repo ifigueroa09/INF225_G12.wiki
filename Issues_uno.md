@@ -20,7 +20,7 @@ Se detectaron dos issues relevantes, uno de ellos es:
 
 ---
 
-### 📎 Contexto técnico
+### Contexto técnico
 
 SonarCloud recomienda reemplazar `VARCHAR` por `VARCHAR2`, debido a que en Oracle el tipo `VARCHAR` podría tener cambios en su comportamiento futuro.
 
@@ -28,14 +28,14 @@ Sin embargo, **nuestro proyecto utiliza MySQL**, donde:
 
 | Tipo | ¿Existe en MySQL? | Consecuencia |
 |------|------------------|--------------|
-| `VARCHAR` | ✅ Sí | Correcto |
-| `VARCHAR2` | ❌ No | Error en ejecución |
+| `VARCHAR` |  Sí | Correcto |
+| `VARCHAR2` |  No | Error en ejecución |
 
 ---
 
-### 🧠 Decisión del Equipo
+###  Decisión del Equipo
 
-> ❗ **Issue clasificado como *falso positivo*. No se aplica la corrección.**
+>  **Issue clasificado como *falso positivo*. No se aplica la corrección.**
 
 Razón:
 
@@ -43,41 +43,6 @@ Razón:
 
 ---
 
-### 📅 Registro
 
-| Responsable | Tiempo | Acción |
-|------------|--------|--------|
-| @NOMBRE     | 5 min  | Revisión y documentación del issue |
 
----
 
----
-
-## 🧩 Issue 2 — “Unexpected Negated Condition”
-
-### 📌 Datos del Issue
-
-- **Tipo:** Code Smell  
-- **Severidad:** Minor  
-- **Archivo:** `frontend/src/App.jsx`  
-- **Regla:** `javascript:S7735`  
-- **Tags:** Readability, Maintainability
-
-### 🖼 Evidencia
-
-*(Insertar captura aquí)*
-
----
-
-### 📎 Explicación
-
-El código original usaba una condición negada (`!condición`) dentro de una expresión ternaria JSX, lo que aumenta la dificultad cognitiva para lectura y mantenimiento.
-
-#### ❌ Código Antes
-
-```jsx
-{!materiaUsuario ? (
-  <ListaMaterias />
-) : (
-  <FormularioUsuario />
-)}
