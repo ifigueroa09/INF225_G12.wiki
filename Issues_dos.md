@@ -28,6 +28,7 @@ El código original usaba una condición negada (`!condición`) dentro de una ex
 ) : (
   <FormularioUsuario />
 )}
+```
 ### Código corregido
 ```jsx
 {materiaUsuario ? (
@@ -35,6 +36,7 @@ El código original usaba una condición negada (`!condición`) dentro de una ex
 ) : (
   <ListaMaterias />
 )}
+```
 ### Justificación de la solución
 Se decidió aplicar la corrección sugerida por SonarCloud porque:
 - La modificación no altera el comportamiento funcional del sistema.
